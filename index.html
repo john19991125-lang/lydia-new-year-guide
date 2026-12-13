@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="only light">
-<meta name="format-detection" content="telephone=no">
+<meta name="format-detection" content="telephone=no,date=no,address=no,email=no">
 <meta name="theme-color" content="#faf7ef">
-<meta name="description" content="一頁看懂年前備盒、除夕午後五福紅包和晚間送化的材料與操作。每個步驟都能直接看影片。">
-<title>迎春納福｜一頁操作手帖</title>
-<link rel="icon" href="./mark.webp?rev=7">
+<meta name="description" content="2027 年年前壓賈貴人、五福臨門壓箱寶、送化賈貴人寶的日期、材料與操作。每個步驟都能直接看影片。">
+<title>莉蒂雅｜2027 迎春納福操作手帖</title>
+<link rel="icon" href="./mark.webp?rev=10">
 <style>:root {
   font: 16px/1.65 "PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
   --ink: #1c3d34;
@@ -163,6 +163,42 @@ body.modal {overflow:hidden}
   .phaseIntro img {width:78px}
   h3 {font-size:1.16rem}
 }
+nav a {justify-content:center;text-align:center}
+nav a:first-child {padding-right:0}
+nav b,.time {color:#972e2d;-webkit-text-fill-color:currentColor;letter-spacing:.02em}
+nav strong {display:block;white-space:nowrap;margin-block:.12em}
+nav small {display:block;font-variant-numeric:tabular-nums;font-size:.94rem;line-height:1.4;white-space:nowrap}
+.calendar {font-size:.96rem;line-height:1.55;margin-top:.25em}
+.time {font-variant-numeric:tabular-nums;font-size:1.04rem;line-height:1.6}
+.phaseIntro {justify-content:flex-start}
+.phaseIntro img {object-fit:contain}
+@media (max-width:920px) {
+  .calendar {font-size:.88rem}
+  .phaseIntro img {width:25%}
+}
+@media (max-width:760px) {
+  .phaseIntro {justify-content:space-between}
+  .phaseIntro img {width:clamp(72px,27%,138px)}
+  .calendar {font-size:.95rem}
+  .intro p {max-width:26em}
+}
+@media (max-width:580px) {
+  .intro p {max-width:17em;line-height:1.55;font-size:.93rem}
+  .intro {padding:7px 0}
+  nav a {padding:2px 1px}
+  nav strong {font-size:clamp(.75rem,3.86vw,1.05rem);letter-spacing:0}
+  nav b {font-size:clamp(.71rem,3.45vw,.92rem);letter-spacing:0}
+  nav small {font-size:clamp(.74rem,3.5vw,.94rem)}
+}
+@media (max-width:359px) {
+  .phaseIntro img {width:64px}
+  .calendar {font-size:.86rem}
+  .time {font-size:.94rem}
+  h2 {font-size:1.29rem}
+}
+.materials p span {display:inline-block;max-width:100%}
+@media (max-width:580px){.intro .wide{display:none}}
+@media (min-width:581px) {.intro .compact {display:none}.intro p {word-spacing:.1em}}
 @media print {
   .mast button,.demo,dialog,footer {display:none!important}
   .mast {position:static}
@@ -180,76 +216,79 @@ body.modal {overflow:hidden}
 <body>
 <main class="wrap" id="home">
   <header class="mast">
-    <img class="company-logo" src="./lydia-wide.png?rev=7" width="129" height="44" alt="莉蒂雅 LYDIA">
+    <img class="company-logo" src="./lydia-wide.png?rev=10" width="129" height="44" alt="莉蒂雅 LYDIA">
     <button class="play" id="watchAll" type="button" aria-haspopup="dialog"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg>看完整動畫</button>
   </header>
   <div class="intro">
-    <div><h1>迎春納福<span>操作手帖</span></h1><p>年前備盒，除夕午後放紅包，晚上取盒送化。</p></div>
-    <img class="cover" src="./cover.webp?rev=7" width="660" height="420" alt="">
+    <div><h1>迎春納福<span>操作手帖</span></h1><p>2027 年新春日程<span class="wide">　</span><br class="compact">年前備盒，除夕放紅包、送化。</p></div>
+    <img class="cover" src="./cover.webp?rev=10" width="660" height="420" alt="">
   </div>
-  <nav id="overview" aria-label="三個時段的操作順序"><a href="#prepare"><span><b>年前指定日</b><strong>送假貴人</strong></span></a><a href="#envelopes"><span><b>除夕午後</b><strong>五福壓箱寶</strong></span></a><a href="#evening"><span><b>除夕晚間</b><strong>送化與祝禱</strong></span></a></nav>
+  <nav id="overview" aria-label="三個時段的操作順序"><a href="#prepare"><span><b>1月31日　巳時</b><strong>年前壓賈貴人</strong><small>09:00–11:00</small></span></a><a href="#envelopes"><span><b>2月5日　未時</b><strong>五福臨門壓箱寶</strong><small>13:00–15:00</small></span></a><a href="#evening"><span><b>2月5日　戌時</b><strong>送化賈貴人寶</strong><small>19:00–21:00</small></span></a></nav>
   <section class="phase p0" id="prepare" aria-labelledby="s0">
           <div class="phaseHead">
             <div class="phaseIntro">
-              <img src="./stage-0.webp?rev=7" alt="" width="500" height="200">
-              <div><div class="time">年前指定日</div><h2 id="s0">送假貴人備盒</h2></div>
+              <img src="./stage-0.webp?rev=10" alt="" width="500" height="200">
+              <div><h2 id="s0">年前壓賈貴人</h2>
+                <div class="calendar">國曆 2027年1月31日<br>農曆十二月廿四</div>
+                <div class="time">巳時　09:00–11:00</div>
+              </div>
             </div>
-            <div class="materials"><b>先備好</b><p>八面玲瓏盒 1 個、盤香 36 盤、元寶香 3 顆、男女圖樣黃紙各 1 張、紅包袋 2 個、紫葫蘆紙 1 張、松枝 3 枝、柏枝 1 枝。</p></div>
+            <div class="materials"><b>先備好</b><p><span>八面玲瓏盒 1 個、</span><span>盤香 36 盤、</span><span>元寶香 3 顆、</span><span>人形黃紙（男）1 張、</span><span>人形黃紙（女）1 張、</span><span>紅包袋 2 個、</span><span>紫葫蘆紙 1 張、</span><span>松枝 3 枝、</span><span>柏枝 1 枝。</span></p></div>
           </div>
           <ol class="instructions"><li><span class="anchor" id="prepare/1"></span><span class="anchor" id="prepare/2"></span>
-              <h3>拆開盤香，平放盒底</h3>
-              <div class="demo" role="group" aria-label="拆開盤香，平放盒底示範">
+              <h3>拆開盤香，平鋪盒底</h3>
+              <div class="demo" role="group" aria-label="拆開盤香，平鋪盒底示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="拆開盤香，平放盒底示範影片" width="1280" height="720" data-offset="20.25"
-            poster="./inline-incense.webp?rev=7" src="./inline-incense.mp4?rev=7"></video>
+            aria-label="拆開盤香，平鋪盒底示範影片" width="1280" height="720" data-offset="21.25"
+            poster="./inline-incense.webp?rev=10" src="./inline-incense.mp4?rev=10"></video>
           <div class="tools" hidden>
-            <button class="toggle" type="button" aria-label="播放拆開盤香，平放盒底" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
+            <button class="toggle" type="button" aria-label="播放拆開盤香，平鋪盒底" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:06</span>
-            <input type="range" min="0" max="5.833" step="0.05" value="0" aria-label="拆開盤香，平放盒底播放進度">
+            <input type="range" min="0" max="5.625" step="0.05" value="0" aria-label="拆開盤香，平鋪盒底播放進度">
             <button class="sound" type="button" aria-label="聽旁白" title="聽旁白"><svg class="icon-mute" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></svg><svg class="icon-volume" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>聽旁白</span></button>
-            <button class="zoom" type="button" aria-label="全螢幕觀看拆開盤香，平放盒底" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
+            <button class="zoom" type="button" aria-label="全螢幕觀看拆開盤香，平鋪盒底" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
           </div>
           <p class="voice-text" hidden></p>
         </div>
-              <div class="rowbody"><p>先輕輕拆開相連的盤香。打開八面玲瓏盒，把 <b>36 盤盤香</b>平放在盒底。元寶香先留在一旁。</p></div>
+              <div class="rowbody"><p>先輕輕拆開相連的盤香，再把 <b>36 盤盤香平鋪在八面玲瓏盒的盒底</b>。元寶香先放在一旁。</p></div>
             </li><li><span class="anchor" id="prepare/3"></span><span class="anchor" id="prepare/4"></span>
               <h3>分別填好兩種紙</h3>
               <div class="demo" role="group" aria-label="分別填好兩種紙示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="分別填好兩種紙示範影片" width="1280" height="720" data-offset="26.6667"
-            poster="./inline-paper.webp?rev=7" src="./inline-paper.mp4?rev=7"></video>
+            aria-label="分別填好兩種紙示範影片" width="1280" height="720" data-offset="27.4583"
+            poster="./inline-paper.webp?rev=10" src="./inline-paper.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放分別填好兩種紙" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:24</span>
-            <input type="range" min="0" max="23.833" step="0.05" value="0" aria-label="分別填好兩種紙播放進度">
+            <input type="range" min="0" max="24.250" step="0.05" value="0" aria-label="分別填好兩種紙播放進度">
             <button class="sound" type="button" aria-label="聽旁白" title="聽旁白"><svg class="icon-mute" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></svg><svg class="icon-volume" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>聽旁白</span></button>
             <button class="zoom" type="button" aria-label="全螢幕觀看分別填好兩種紙" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
           </div>
           <p class="voice-text" hidden></p>
         </div>
-              <div class="rowbody"><p><b>紫葫蘆紙</b>上半部填心中的信仰和自己的姓名，生辰、住址可選填。下半部在「送走」後填自己的姓名，再填對方姓名，可寫多位。<br><b>人形黃紙</b>各寫對方姓名。<b>男圖、女圖兩張都要貼松枝和柏枝</b>，放在人物腹部偏左，用膠帶橫壓枝梗，留出右側姓名欄。填好的紫葫蘆紙先留著。</p></div>
+              <div class="rowbody"><p><b>紫葫蘆紙</b>上半部填心中的信仰和自己的姓名，生辰、住址可選填。下半部在「送走」後填自己的姓名，再填對方姓名，可寫多位。<br>在兩張<b>人形黃紙</b>的姓名欄寫上對方姓名。<b>兩張都要貼松枝和柏枝。</b>把枝葉放在人物腹部偏左的位置，用膠帶橫貼固定枝梗，留出右側姓名欄。填好的紫葫蘆紙先留著。</p></div>
             </li><li><span class="anchor" id="prepare/5"></span><span class="anchor" id="prepare/6"></span>
-              <h3>男女分袋，再入盒</h3>
-              <div class="demo" role="group" aria-label="男女分袋，再入盒示範">
+              <h3>人形黃紙分袋，再入盒</h3>
+              <div class="demo" role="group" aria-label="人形黃紙分袋，再入盒示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="男女分袋，再入盒示範影片" width="1280" height="720" data-offset="51.0833"
-            poster="./inline-sleeves.webp?rev=7" src="./inline-sleeves.mp4?rev=7"></video>
+            aria-label="人形黃紙分袋，再入盒示範影片" width="1280" height="720" data-offset="52.2917"
+            poster="./inline-sleeves.webp?rev=10" src="./inline-sleeves.mp4?rev=10"></video>
           <div class="tools" hidden>
-            <button class="toggle" type="button" aria-label="播放男女分袋，再入盒" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
-            <span class="clock">0:00 / 0:12</span>
-            <input type="range" min="0" max="12.417" step="0.05" value="0" aria-label="男女分袋，再入盒播放進度">
+            <button class="toggle" type="button" aria-label="播放人形黃紙分袋，再入盒" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
+            <span class="clock">0:00 / 0:14</span>
+            <input type="range" min="0" max="13.833" step="0.05" value="0" aria-label="人形黃紙分袋，再入盒播放進度">
             <button class="sound" type="button" aria-label="聽旁白" title="聽旁白"><svg class="icon-mute" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></svg><svg class="icon-volume" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>聽旁白</span></button>
-            <button class="zoom" type="button" aria-label="全螢幕觀看男女分袋，再入盒" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
+            <button class="zoom" type="button" aria-label="全螢幕觀看人形黃紙分袋，再入盒" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
           </div>
           <p class="voice-text" hidden></p>
         </div>
-              <div class="rowbody"><p>男圖從左邊的袋口放入，女圖放進右邊的紅包袋。<b>一張一袋，紙張完全放入後再封口。</b>先把兩個紅包放到盒內盤香上，再放 <b>3 顆元寶香</b>。</p></div>
+              <div class="rowbody"><p><b>人形黃紙（男）</b>放進左邊的紅包袋，<b>人形黃紙（女）</b>放進右邊的紅包袋。<b>一張一袋，紙張完全放入後再封口。</b>先把兩個紅包放到盒內盤香上，再放 <b>3 顆元寶香</b>。</p></div>
             </li><li><span class="anchor" id="prepare/7"></span><span class="anchor" id="prepare/8"></span><span class="anchor" id="prepare/9"></span>
               <h3>對福合蓋，貼紙收好</h3>
               <div class="demo" role="group" aria-label="對福合蓋，貼紙收好示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="對福合蓋，貼紙收好示範影片" width="1280" height="720" data-offset="64.0833"
-            poster="./inline-lid.webp?rev=7" src="./inline-lid.mp4?rev=7"></video>
+            aria-label="對福合蓋，貼紙收好示範影片" width="1280" height="720" data-offset="66.7083"
+            poster="./inline-lid.webp?rev=10" src="./inline-lid.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放對福合蓋，貼紙收好" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:18</span>
@@ -264,21 +303,24 @@ body.modal {overflow:hidden}
         </section><section class="phase p1" id="envelopes" aria-labelledby="s1">
           <div class="phaseHead">
             <div class="phaseIntro">
-              <img src="./stage-1.webp?rev=7" alt="" width="500" height="200">
-              <div><div class="time">除夕午後</div><h2 id="s1">五福臨門壓箱寶</h2></div>
+              <img src="./stage-1.webp?rev=10" alt="" width="500" height="200">
+              <div><h2 id="s1">五福臨門壓箱寶</h2>
+                <div class="calendar">國曆 2027年2月5日<br>農曆十二月廿九（除夕）</div>
+                <div class="time">未時　13:00–15:00</div>
+              </div>
             </div>
-            <div class="materials"><b>先備好</b><p>五福紅包袋 5 個、百元新臺幣新鈔 5 張、羅經卡 5 張、擴香卡 5 張、特調香水 1 瓶（參考版為 8 mL）。</p></div>
+            <div class="materials"><b>先備好</b><p><span>五福紅包袋 5 個、</span><span>百元新臺幣新鈔 5 張、</span><span>羅經卡 5 張、</span><span>擴香卡 5 張、</span><span>特調香水 1 瓶（參考版為 8 mL）。</span></p></div>
           </div>
           <ol class="instructions"><li><span class="anchor" id="envelopes/1"></span><span class="anchor" id="envelopes/2"></span>
               <h3>寫願望，噴好擴香卡</h3>
               <div class="demo" role="group" aria-label="寫願望，噴好擴香卡示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="寫願望，噴好擴香卡示範影片" width="1280" height="720" data-offset="82.7917"
-            poster="./inline-wishes.webp?rev=7" src="./inline-wishes.mp4?rev=7"></video>
+            aria-label="寫願望，噴好擴香卡示範影片" width="1280" height="720" data-offset="85.4167"
+            poster="./inline-wishes.webp?rev=10" src="./inline-wishes.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放寫願望，噴好擴香卡" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
-            <span class="clock">0:00 / 0:12</span>
-            <input type="range" min="0" max="12.292" step="0.05" value="0" aria-label="寫願望，噴好擴香卡播放進度">
+            <span class="clock">0:00 / 0:16</span>
+            <input type="range" min="0" max="15.625" step="0.05" value="0" aria-label="寫願望，噴好擴香卡播放進度">
             <button class="sound" type="button" aria-label="聽旁白" title="聽旁白"><svg class="icon-mute" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></svg><svg class="icon-volume" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>聽旁白</span></button>
             <button class="zoom" type="button" aria-label="全螢幕觀看寫願望，噴好擴香卡" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
           </div>
@@ -289,8 +331,8 @@ body.modal {overflow:hidden}
               <h3>每袋裝入三樣</h3>
               <div class="demo" role="group" aria-label="每袋裝入三樣示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="每袋裝入三樣示範影片" width="1280" height="720" data-offset="95.6667"
-            poster="./inline-filling.webp?rev=7" src="./inline-filling.mp4?rev=7"></video>
+            aria-label="每袋裝入三樣示範影片" width="1280" height="720" data-offset="101.625"
+            poster="./inline-filling.webp?rev=10" src="./inline-filling.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放每袋裝入三樣" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:10</span>
@@ -305,8 +347,8 @@ body.modal {overflow:hidden}
               <h3>依圖放在床墊下</h3>
               <div class="demo" role="group" aria-label="依圖放在床墊下示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="依圖放在床墊下示範影片" width="1280" height="720" data-offset="105.8333"
-            poster="./inline-bed.webp?rev=7" src="./inline-bed.mp4?rev=7"></video>
+            aria-label="依圖放在床墊下示範影片" width="1280" height="720" data-offset="111.7917"
+            poster="./inline-bed.webp?rev=10" src="./inline-bed.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放依圖放在床墊下" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:14</span>
@@ -316,26 +358,29 @@ body.modal {overflow:hidden}
           </div>
           <p class="voice-text" hidden></p>
         </div>
-              <div class="rowbody"><p>以床頭為上方，掀起床墊。<b>左上放福、右上放祿、正中放財、右下放壽、左下放喜。</b>對照下圖檢查後，再把床墊放回去。</p><figure class="bed"><figcaption>五福紅包放置位置</figcaption><img src="./bed-map.webp?rev=7" width="500" height="490" alt="床頭在上，左上福、右上祿、中央財、左下喜、右下壽。"></figure></div>
+              <div class="rowbody"><p>以床頭為上方，掀起床墊。<b>左上放福、右上放祿、正中放財、右下放壽、左下放喜。</b>對照下圖檢查後，再把床墊放回去。</p><figure class="bed"><figcaption>五福紅包放置位置</figcaption><img src="./bed-map.webp?rev=10" width="500" height="500" alt="床頭在上，左上福、右上祿、中央財、左下喜、右下壽。"></figure></div>
             </li></ol>
         </section><section class="phase p2" id="evening" aria-labelledby="s2">
           <div class="phaseHead">
             <div class="phaseIntro">
-              <img src="./stage-2.webp?rev=7" alt="" width="500" height="200">
-              <div><div class="time">除夕晚間</div><h2 id="s2">送化與祝禱</h2></div>
+              <img src="./stage-2.webp?rev=10" alt="" width="500" height="200">
+              <div><h2 id="s2">送化賈貴人寶</h2>
+                <div class="calendar">國曆 2027年2月5日<br>農曆十二月廿九（除夕）</div>
+                <div class="time">戌時　19:00–21:00</div>
+              </div>
             </div>
-            <div class="materials"><b>先備好</b><p>年前封好的八面玲瓏盒 1 個、適合送化的戶外金爐。</p></div>
+            <div class="materials"><b>先備好</b><p><span>年前封好的八面玲瓏盒 1 個、</span><span>適合送化的戶外金爐。</span></p></div>
           </div>
           <ol class="instructions"><li><span class="anchor" id="evening/1"></span>
               <h3>取出封盒，在戶外送化</h3>
               <div class="demo" role="group" aria-label="取出封盒，在戶外送化示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="取出封盒，在戶外送化示範影片" width="1280" height="720" data-offset="120.0"
-            poster="./inline-furnace.webp?rev=7" src="./inline-furnace.mp4?rev=7"></video>
+            aria-label="取出封盒，在戶外送化示範影片" width="1280" height="720" data-offset="125.9583"
+            poster="./inline-furnace.webp?rev=10" src="./inline-furnace.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放取出封盒，在戶外送化" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
-            <span class="clock">0:00 / 0:12</span>
-            <input type="range" min="0" max="11.792" step="0.05" value="0" aria-label="取出封盒，在戶外送化播放進度">
+            <span class="clock">0:00 / 0:11</span>
+            <input type="range" min="0" max="11.292" step="0.05" value="0" aria-label="取出封盒，在戶外送化播放進度">
             <button class="sound" type="button" aria-label="聽旁白" title="聽旁白"><svg class="icon-mute" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l6 6m0-6-6 6"/></svg><svg class="icon-volume" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span>聽旁白</span></button>
             <button class="zoom" type="button" aria-label="全螢幕觀看取出封盒，在戶外送化" title="全螢幕"><svg class="icon-expand" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5M9 20H4v-5"/></svg></button>
           </div>
@@ -346,8 +391,8 @@ body.modal {overflow:hidden}
               <h3>送化時念祝禱</h3>
               <div class="demo" role="group" aria-label="送化時念祝禱示範">
           <video muted loop playsinline webkit-playsinline preload="none" controls
-            aria-label="送化時念祝禱示範影片" width="1280" height="720" data-offset="132.375"
-            poster="./inline-prayer.webp?rev=7" src="./inline-prayer.mp4?rev=7"></video>
+            aria-label="送化時念祝禱示範影片" width="1280" height="720" data-offset="137.8333"
+            poster="./inline-prayer.webp?rev=10" src="./inline-prayer.mp4?rev=10"></video>
           <div class="tools" hidden>
             <button class="toggle" type="button" aria-label="播放送化時念祝禱" title="播放"><svg class="icon-play" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6 4.4v15.2q0 1.5 1.3.8l12.5-7.6q1.2-.8 0-1.6L7.3 3.6Q6 2.9 6 4.4Z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><path stroke-width="3.7" d="M8 5v14M16 5v14"/></svg></button>
             <span class="clock">0:00 / 0:15</span>
@@ -360,7 +405,7 @@ body.modal {overflow:hidden}
               <div class="rowbody"><p>依序代入心中的信仰、自己的姓名、對方的姓名。有多位對象時，可依次念出。</p><blockquote>恭請<em>〔心中的信仰〕</em>慈悲做主，送走<em>〔自己的姓名〕</em>的賈貴人<em>〔對方的姓名〕</em>。惡緣轉善緣，貴人來相助，一切平安吉祥福。</blockquote></div>
             </li></ol>
         </section>
-  <img class="print-mark" src="./lydia-wide.png?rev=7" alt="">
+  <img class="print-mark" src="./lydia-wide.png?rev=10" alt="">
   <footer><a href="#home">回到頁首</a></footer>
 </main>
 <dialog aria-labelledby="clipTitle">
@@ -369,8 +414,8 @@ body.modal {overflow:hidden}
   <p id="spoken" aria-label="本段旁白"></p><p id="status" role="status"></p>
 </dialog>
 <script>
-const film='./guide.mp4?rev=7';
-const spokenCues=[[0.4, "過年前先把盒子準備好。除夕下午放紅包，晚上再送化。", 5.29], [5.942, "先準備一個八面玲瓏盒。盤香要三十六盤，元寶香要三顆。", 10.981], [11.65, "男圖和女圖各一張，再準備兩個紅包袋，還有一張紫葫蘆紙。", 16.389], [16.389, "松枝準備三枝，柏枝只要一枝。", 19.699], [20.358, "先把連在一起的盤香輕輕拆開。數出三十六盤，平放在盒底。", 26.132], [26.775, "先看紫葫蘆紙的上半部。填上你的信仰和姓名，生辰跟住址可以選填。", 33.265], [33.265, "下半部先寫自己的名字，再寫你想送走的人。有好幾位，就依序寫下來。", 39.302], [39.983, "兩張黃紙的姓名欄，都要填上對方的名字。", 43.553], [43.553, "用膠帶把松枝和柏枝固定在圖中偏左的位置。兩張都要貼，別蓋住右邊的名字。", 50.511], [51.192, "男圖放進左邊的紅包袋，女圖放進右邊的紅包袋。", 55.241], [55.241, "兩張都放好，再把兩個袋口封起來。", 58.077], [58.733, "把這兩個紅包平放在盤香上。", 61.07], [61.07, "接著，放進三顆元寶香。", 63.302], [64.192, "先把盒蓋和盒身上的福字對齊。", 67.331], [67.331, "盒子蓋好以後，記得別再打開了。", 69.856], [70.525, "把紫葫蘆紙對折，貼在盒蓋上。", 73.261], [73.261, "如果有準備大羅盤或小方盤，就放在盒子上面。", 76.914], [77.608, "把盒子放在別人拿不到的櫃子頂上，等到除夕晚上再拿下來。", 82.232], [82.9, "除夕下午，拿出福、祿、壽、喜、財這五個紅包。", 86.638], [86.638, "在每個紅包正面的空白處，寫下你的新年願望。", 90.419], [91.067, "拿出五張擴香卡，每一張都噴上特調香水。", 94.748], [95.775, "每個紅包裡，放一張百元新鈔、一張羅經卡，還有一張噴過香水的擴香卡。", 101.956], [101.956, "另外四個紅包也一樣，每袋都放這三樣。", 105.294], [105.942, "先看清楚床頭在哪一邊，再掀起床墊。", 109.659], [109.659, "靠床頭的左邊放福，右邊放祿。正中間放財，右下角放壽，左下角放喜。", 116.366], [116.366, "對照畫面檢查一下，再把床墊放回去。", 119.463], [120.108, "除夕晚上，照習俗做好準備，請大人把封好的盒子帶到戶外的金爐。", 126.103], [126.103, "把整個盒子放進金爐，讓它燒成灰。送化的時候，跟著畫面一起念。", 131.811], [132.483, "恭請我所信奉的神明，慈悲做主。", 135.459], [135.459, "「送走」後先念自己的名字，接著念「的賈貴人」，最後念對方的名字。", 140.718], [141.358, "惡緣轉善緣，貴人來相助，一切平安吉祥福。", 145.752]];
+const film='./guide.mp4?rev=10';
+const spokenCues=[[0.4, "一月三十一號，早上九點到十一點，先準備好壓賈貴人的盒子。", 5.946], [6.608, "先準備一個八面玲瓏盒。盤香要三十六盤，元寶香要三顆。", 11.648], [12.317, "人形黃紙，男、女各一張。再準備兩個紅包袋，還有一張紫葫蘆紙。", 17.387], [17.387, "松枝準備三枝，柏枝只要一枝。", 20.697], [21.358, "先把連在一起的盤香輕輕拆開，再把三十六盤都平鋪在盒底。", 26.923], [27.567, "先看紫葫蘆紙的上半部。填上你的信仰和姓名，生辰跟住址可以選填。", 34.056], [34.056, "下半部先寫自己的名字，再寫你想送走的人。有好幾位，就依序寫下來。", 40.094], [40.775, "在兩張人形黃紙的姓名欄，都寫上對方的名字。", 44.8], [44.8, "用膠帶把松枝和柏枝固定在圖中偏左的位置。兩張都要貼，別蓋住右邊的名字。", 51.759], [52.4, "人形黃紙要分開裝。男的放左邊這一袋，女的放右邊這一袋。", 57.861], [57.861, "兩張都放好，再把兩個袋口封起來。", 60.696], [61.358, "把這兩個紅包平放在盤香上。", 63.695], [63.695, "接著，放進三顆元寶香。", 65.927], [66.817, "先把盒蓋和盒身上的福字對齊。", 69.956], [69.956, "盒子蓋好以後，記得別再打開了。", 72.481], [73.15, "把紫葫蘆紙對折，貼在盒蓋上。", 75.886], [75.886, "如果有準備大羅盤或小方盤，就放在盒子上面。", 79.539], [80.233, "把盒子放在別人拿不到的櫃子頂上，等到除夕晚上再拿下來。", 84.857], [85.525, "二月五號，除夕下午一點到三點。拿出福、祿、壽、喜、財這五個紅包。", 92.565], [92.565, "在每個紅包正面的空白處，寫下你的新年願望。", 96.346], [97.025, "拿出五張擴香卡，每一張都噴上特調香水。", 100.706], [101.733, "每個紅包裡，放一張百元新鈔、一張羅經卡，還有一張噴過香水的擴香卡。", 107.914], [107.914, "另外四個紅包也一樣，每袋都放這三樣。", 111.252], [111.9, "先看清楚床頭在哪一邊，再掀起床墊。", 115.617], [115.617, "靠床頭的左邊放福，右邊放祿。正中間放財，右下角放壽，左下角放喜。", 122.324], [122.324, "對照畫面檢查一下，再把床墊放回去。", 125.422], [126.067, "除夕晚上七點到九點，請大人把封好的盒子帶到戶外的金爐。", 131.555], [131.555, "把整個盒子放進金爐，讓它燒成灰。送化的時候，跟著畫面一起念。", 137.263], [137.942, "恭請我所信奉的神明，慈悲做主。", 140.917], [140.917, "「送走」後先念自己的名字，接著念「的賈貴人」，最後念對方的名字。", 146.176], [146.817, "惡緣轉善緣，貴人來相助，一切平安吉祥福。", 151.21]];
 const panel = document.querySelector('dialog');
 const movie = panel.querySelector('video');
 const watchAll = document.getElementById('watchAll');
